@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Kappu by Brew Lore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== HEADER (same on all pages) ===== -->
+    <header class="site-header">
+        <a href="./index.html" class="logo">
+            <img src="./images/logo-mark.webp" alt="Kappu logo: the Kannada letter ka shaped like a coffee siphon" width="32" height="32">
+            <span class="logo-text">KAPPU</span>
+        </a>
+        <nav class="site-nav">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./menu.html" class="nav-current">Menu</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./visit.html">Visit</a></li>
+                <li><a href="./order.html">Order</a></li>
+            </ul>
+        </nav>
+        <a class="btn btn-cream header-cta" href="https://www.zomato.com/bangalore/kappu-hsr-bangalore">ORDER ON ZOMATO</a>
+        <button type="button" class="menu-toggle">Menu</button>
+    </header>
+
+    <main>
+        <!-- ===== PAGE HERO ===== -->
+        <section class="page-hero band-dark">
+            <div class="container">
+                <h1>THE MENU</h1>
+                <p>Espresso, hand-brewed black, cold brews, signatures and summer specials. Prices in ₹.</p>
+                <nav class="menu-nav">
+                    <ul>
+                        <li><a href="#espresso">Espresso</a></li>
+                        <li><a href="#signatures">Signatures</a></li>
+                        <li><a href="#manual">Manual Brew</a></li>
+                        <li><a href="#cold">Cold Brew</a></li>
+                        <li><a href="#coolers">Coolers</a></li>
+                        <li><a href="#noncoffee">Non Coffee</a></li>
+                        <li><a href="#tea">Tea</a></li>
+                        <li><a href="#summer">Summer Specials</a></li>
+                        <li><a href="#addons">Add-ons</a></li>
+                    </ul>
+                </nav>
+                <img src="./images/photo-shelf.jpg" alt="Brewing gear, Kappu coffee bags and the bean chalkboard on a shelf" width="765" height="956" class="hero-photo">
+            </div>
+        </section>
+
+        <!-- ===== ESPRESSO ===== -->
+        <section id="espresso" class="section band-light">
+            <div class="container">
+                <h2>ESPRESSO</h2>
+                <table class="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Hot</th>
+                            <th>Iced</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Espresso</td>
+                            <td colspan="2">120</td>
+                        </tr>
+                        <tr>
+                            <td>Americano</td>
+                            <td>140</td>
+                            <td>150</td>
+                        </tr>
+                        <tr>
+                            <td>Cortado</td>
+                            <td>140</td>
+                            <td>160</td>
+                        </tr>
+                        <tr>
+                            <td>Macchiato</td>
+                            <td colspan="2">140</td>
+                        </tr>
+                        <tr>
+                            <td>Cappuccino</td>
+                            <td colspan="2">160</td>
+                        </tr>
+                        <tr>
+                            <td>Latte</td>
+                            <td>160</td>
+                            <td>180</td>
+                        </tr>
+                        <tr>
+                            <td>Flat White</td>
+                            <td colspan="2">170</td>
+                        </tr>
+                        <tr>
+                            <td>Spanish Latte</td>
+                            <td>190</td>
+                            <td>210</td>
+                        </tr>
+                        <tr>
+                            <td>Mocha
+                                <span class="item-note">Add-on: 99% dark chocolate</span></td>
+                            <td>210</td>
+                            <td>230</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Prices in ₹</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- ===== SIGNATURES ===== -->
+        <section id="signatures" class="section band-dark">
+            <div class="container">
+                <h2>SIGNATURES</h2>
+                <table class="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Hot</th>
+                            <th>Iced</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Drunken Latte
+                                <span class="item-note">Barrel-aged espresso, condensed milk, milk of choice</span></td>
+                            <td>240</td>
+                            <td>260</td>
+                        </tr>
+                        <tr>
+                            <td>Vietnamese Iced Coffee
+                                <span class="item-note">Brewed coffee, condensed milk, cinnamon, shaken with ice</span></td>
+                            <td colspan="2">190</td>
+                        </tr>
+                        <tr>
+                            <td>Orange Zest Mocha
+                                <span class="item-note">99% cacao, in-house orange puree, espresso, milk of choice</span></td>
+                            <td>280</td>
+                            <td>300</td>
+                        </tr>
+                        <tr>
+                            <td>House Filter Coffee
+                                <span class="item-note">South Indian style, espresso base</span></td>
+                            <td colspan="2">150</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Prices in ₹</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- ===== MANUAL BREW ===== -->
+        <section id="manual" class="section band-light">
+            <div class="container">
+                <h2>MANUAL BREW</h2>
+                <p>Ask us for available microlots and bean options.</p>
+                <table class="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Hot</th>
+                            <th>Iced</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Pour Over</td>
+                            <td>180</td>
+                            <td>200</td>
+                        </tr>
+                        <tr>
+                            <td>AeroPress</td>
+                            <td>180</td>
+                            <td>200</td>
+                        </tr>
+                        <tr>
+                            <td>Chemex</td>
+                            <td>180</td>
+                            <td>200</td>
+                        </tr>
+                        <tr>
+                            <td>French Press</td>
+                            <td>180</td>
+                            <td>200</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Prices in ₹</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- ===== COLD BREW ===== -->
+        <section id="cold" class="section band-dark">
+            <div class="container">
+                <h2>COLD BREW</h2>
+                <table class="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Classic Cold Brew
+                                <span class="item-note">House brew, 24-hour steep</span></td>
+                            <td>220</td>
+                        </tr>
+                        <tr>
+                            <td>Barrel-Aged Cold Brew
+                                <span class="item-note">Barrel-aged beans, 28-hour steep</span></td>
+                            <td>300</td>
+                        </tr>
+                        <tr>
+                            <td>Orange Cold Brew
+                                <span class="item-note">Classic cold brew, in-house orange puree</span></td>
+                            <td>250</td>
+                        </tr>
+                        <tr>
+                            <td>Cranberry Cold Brew
+                                <span class="item-note">Classic cold brew, cranberry juice</span></td>
+                            <td>250</td>
+                        </tr>
+                        <tr>
+                            <td>Coconut Cold Brew
+                                <span class="item-note">Classic cold brew, coconut water</span></td>
+                            <td>250</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">Prices in ₹</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- ===== COOLERS ===== -->
+        <section id="coolers" class="section band-light">
+            <div class="container">
+                <h2>COOLERS</h2>
+                <table class="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Espresso Tonic</td>
+                            <td>180</td>
+                        </tr>
+                        <tr>
+                            <td>Espresso Ginger-Ale</td>
+                            <td>180</td>
+                        </tr>
+                        <tr>
+                            <td>Cascara Spritzer</td>
+                            <td>220</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">Prices in ₹</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- ===== NON COFFEE ===== -->
+        <section id="noncoffee" class="section band-dark">
+            <div class="container">
+                <h2>NON COFFEE</h2>
+                <table class="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Hot</th>
+                            <th>Iced</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Hot Chocolate
+                                <span class="item-note">Add-on: 99% dark chocolate</span></td>
+                            <td colspan="2">230</td>
+                        </tr>
+                        <tr>
+                            <td>Cold Chocolate
+                                <span class="item-note">Add-on: 99% dark chocolate</span></td>
+                            <td colspan="2">250</td>
+                        </tr>
+                        <tr>
+                            <td>Matcha Latte</td>
+                            <td>210</td>
+                            <td>230</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Prices in ₹</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- ===== TEA ===== -->
+        <section id="tea" class="section band-light">
+            <div class="container">
+                <h2>TEA</h2>
+                <table class="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Cascara</td>
+                            <td>180</td>
+                        </tr>
+                        <tr>
+                            <td>Green</td>
+                            <td>150</td>
+                        </tr>
+                        <tr>
+                            <td>Peppermint</td>
+                            <td>150</td>
+                        </tr>
+                        <tr>
+                            <td>Chamomile</td>
+                            <td>150</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">Prices in ₹</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- ===== SUMMER SPECIALS ===== -->
+        <section id="summer" class="section band-dark">
+            <div class="container">
+                <h2>SUMMER SPECIALS</h2>
+                <table class="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>The Toasted One
+                                <span class="item-note">In-house toasted coconut syrup, espresso over coconut milk and ice</span></td>
+                            <td>260</td>
+                        </tr>
+                        <tr>
+                            <td>Blueberry Noir
+                                <span class="item-note">Blueberry compote, tonic water and espresso over ice</span></td>
+                            <td>250</td>
+                        </tr>
+                        <tr>
+                            <td>Island Black
+                                <span class="item-note">Espresso and coconut cream, layered over coconut water and ice</span></td>
+                            <td>260</td>
+                        </tr>
+                        <tr>
+                            <td>The Kappu Mazagran
+                                <span class="item-note">Espresso shaken with lemon and mint, served over ice</span></td>
+                            <td>260</td>
+                        </tr>
+                        <tr>
+                            <td>Cold Fashioned
+                                <span class="item-note">Whiskey barrel cold brew and bitters over ice, garnished with orange peel</span></td>
+                            <td>320</td>
+                        </tr>
+                        <tr>
+                            <td>The Green Cloud
+                                <span class="item-note">Matcha whipped with coconut cream, layered over coconut water and ice</span></td>
+                            <td>300</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">Prices in ₹</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- ===== ADD-ONS ===== -->
+        <section id="addons" class="section band-light">
+            <div class="container">
+                <h2>ADD-ONS</h2>
+                <table class="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Extra Espresso Shot</td>
+                            <td>60</td>
+                        </tr>
+                        <tr>
+                            <td>Almond, Oat or Soy Milk</td>
+                            <td>30</td>
+                        </tr>
+                        <tr>
+                            <td>Honey</td>
+                            <td>20</td>
+                        </tr>
+                        <tr>
+                            <td>Tonic Water</td>
+                            <td>50</td>
+                        </tr>
+                        <tr>
+                            <td>Ginger Ale</td>
+                            <td>50</td>
+                        </tr>
+                        <tr>
+                            <td>Coconut Water</td>
+                            <td>60</td>
+                        </tr>
+                        <tr>
+                            <td>99% Dark Chocolate</td>
+                            <td>50</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">Prices in ₹</td>
+                        </tr>
+                    </tfoot>
+                </table>
+                <div class="button-row">
+                    <a href="https://www.zomato.com/bangalore/kappu-hsr-bangalore" class="btn btn-gold">ORDER ON ZOMATO</a>
+                    <a href="./order.html" class="btn btn-gold">ORDER ONLINE</a>
+                    <a href="./visit.html" class="btn btn-outline">VISIT US</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER (same on all pages) ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <a href="./index.html" class="logo">
+                    <img src="./images/logo-mark.webp" alt="Kappu logo: the Kannada letter ka shaped like a coffee siphon" width="32" height="32">
+                    <span class="logo-text">KAPPU</span>
+                </a>
+                <p class="footer-tagline">CELEBRATING BLACK COFFEE SINCE 14 JUNE 2025</p>
+            </div>
+            <div class="footer-grid">
+                <div class="footer-contact">
+                    <h2 class="footer-title">VISIT</h2>
+                    <p>552, 15th Cross, Agaram,<br>16th Main Road, HSR Layout,<br>Bengaluru</p>
+                    <p><a href="tel:+919663726634">+91 96637 26634</a></p>
+                    <p><a href="mailto:okappuhsr@gmail.com">okappuhsr@gmail.com</a></p>
+                </div>
+                <div>
+                    <h2 class="footer-title">EXPLORE</h2>
+                    <ul class="footer-links">
+                        <li><a href="./index.html">HOME</a></li>
+                        <li><a href="./menu.html">MENU</a></li>
+                        <li><a href="./about.html">ABOUT</a></li>
+                        <li><a href="./visit.html">VISIT</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="footer-title">FOLLOW</h2>
+                    <ul class="footer-links">
+                        <li><a href="https://www.instagram.com/kappubybrewlore/">INSTAGRAM</a></li>
+                        <li><a href="https://www.zomato.com/bangalore/kappu-hsr-bangalore">ZOMATO</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <p class="copyright">© 2026 KAPPU BY BREW LORE. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <!-- ===== MOBILE BOTTOM BAR (same on all pages) ===== -->
+    <div class="mobile-cta-bar">
+        <a href="tel:+919663726634">CALL US</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Kappu+HSR+Layout+Bengaluru">DIRECTIONS</a>
+        <a href="https://www.zomato.com/bangalore/kappu-hsr-bangalore">ORDER</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

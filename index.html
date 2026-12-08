@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kappu | Specialty Black Coffee in HSR Layout, Bengaluru</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== HEADER (same on all pages) ===== -->
+    <header class="site-header">
+        <a href="./index.html" class="logo">
+            <img src="./images/logo-mark.webp" alt="Kappu logo: the Kannada letter ka shaped like a coffee siphon" width="32" height="32">
+            <span class="logo-text">KAPPU</span>
+        </a>
+        <nav class="site-nav">
+            <ul>
+                <li><a href="./index.html" class="nav-current">Home</a></li>
+                <li><a href="./menu.html">Menu</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./visit.html">Visit</a></li>
+                <li><a href="./order.html">Order</a></li>
+            </ul>
+        </nav>
+        <a class="btn btn-cream header-cta" href="https://www.zomato.com/bangalore/kappu-hsr-bangalore">ORDER ON ZOMATO</a>
+        <button type="button" class="menu-toggle">Menu</button>
+    </header>
+
+    <main>
+        <!-- ===== S1: HERO (photo slideshow as a watermark behind the logo and name) ===== -->
+        <section id="hero" class="hero">
+            <div class="float-show" id="floatShow">
+                <div class="float-track">
+                    <div class="float-card frame-gold"><img src="./images/photo-shelf.jpg" alt="Brewing gear, Kappu coffee bags and the bean chalkboard on a shelf" width="765" height="956"></div>
+                    <div class="float-card frame-cream"><img src="./images/photo-latte.jpg" alt="A latte with heart latte art in a black Kappu cup" width="378" height="473"></div>
+                    <div class="float-card frame-brown"><img src="./images/photo-beans.jpg" alt="Close-up of freshly roasted coffee beans" width="529" height="800"></div>
+                    <div class="float-card frame-cream"><img src="./images/photo-logo-black.jpg" alt="Kappu logo in Kannada and English on black" width="335" height="597"></div>
+                    <div class="float-card frame-gold"><img src="./images/photo-latte.jpg" alt="A latte with heart latte art in a black Kappu cup" width="378" height="473"></div>
+                    <div class="float-card frame-brown"><img src="./images/photo-shelf.jpg" alt="Brewing gear, Kappu coffee bags and the bean chalkboard on a shelf" width="765" height="956"></div>
+                    <div class="float-card frame-gold"><img src="./images/photo-shelf.jpg" alt="" width="765" height="956"></div>
+                    <div class="float-card frame-cream"><img src="./images/photo-latte.jpg" alt="" width="378" height="473"></div>
+                    <div class="float-card frame-brown"><img src="./images/photo-beans.jpg" alt="" width="529" height="800"></div>
+                    <div class="float-card frame-cream"><img src="./images/photo-logo-black.jpg" alt="" width="335" height="597"></div>
+                    <div class="float-card frame-gold"><img src="./images/photo-latte.jpg" alt="" width="378" height="473"></div>
+                    <div class="float-card frame-brown"><img src="./images/photo-shelf.jpg" alt="" width="765" height="956"></div>
+                </div>
+            </div>
+            <div class="hero-front">
+                <h1 class="hero-brand">
+                    <img src="./images/logo-mark.webp" alt="" width="320" height="320" class="hero-brand-logo">
+                    <span class="hero-brand-name">KAPPU</span>
+                    <span class="hero-brand-kn kn">ಕಪ್ಪು</span>
+                </h1>
+                <button type="button" class="btn btn-outline slide-toggle" id="slideToggle">PAUSE</button>
+            </div>
+
+        </section>
+
+        <!-- ===== TICKER (moving text strip) ===== -->
+        <div class="ticker">
+            <div class="ticker-track">
+                <span class="ticker-item"><span class="kn">ಕಪ್ಪು</span> · KAPPU · BREWED BLACK · HSR LAYOUT · POUR OVER · AEROPRESS · CHEMEX · FRENCH PRESS · COLD BREW ·</span>
+                <span class="ticker-item"><span class="kn">ಕಪ್ಪು</span> · KAPPU · BREWED BLACK · HSR LAYOUT · POUR OVER · AEROPRESS · CHEMEX · FRENCH PRESS · COLD BREW ·</span>
+            </div>
+        </div>
+
+        <!-- ===== S2: MANUAL BREWS (sticky image on desktop) ===== -->
+        <section id="brews" class="brews section band-light">
+            <div class="container brews-grid">
+                <div class="brews-text">
+                    <h2>NAMED FOR BLACK.<br>BUILT FOR BREWING.</h2>
+                    <p class="brews-intro">Kappu is HSR Layout's home for black coffee, brewed four different ways by hand. Pick a method and taste how much it changes the cup.</p>
+                    <article class="brew-item is-active">
+                        <h3>POUR OVER</h3>
+                        <p><span class="bold">Pour Over</span> is a slow, steady pour through a paper filter. It gives a clean, bright cup that lets the bean speak.</p>
+                    </article>
+                    <article class="brew-item">
+                        <h3>AEROPRESS</h3>
+                        <p><span class="bold">AeroPress</span> uses gentle pressure for a quick, full-bodied brew. Smooth, rich and surprisingly sweet.</p>
+                    </article>
+                    <article class="brew-item">
+                        <h3>CHEMEX</h3>
+                        <p><span class="bold">Chemex</span> uses a thick filter and a glass flask that looks like it came from a lab. The result is a crisp, tea-like clarity.</p>
+                    </article>
+                    <article class="brew-item">
+                        <h3>FRENCH PRESS</h3>
+                        <p><span class="bold">French Press</span> steeps the grounds and presses them with a metal mesh. Heavy body, bold flavour, nothing filtered out.</p>
+                    </article>
+                    <p class="brews-note">Manual brews feature rotating microlots and bean options, depending on what's fresh.</p>
+                </div>
+                <div class="brews-media">
+                    <img src="./images/photo-pourover.jpg" alt="Hot water being poured from a gooseneck kettle over a pour over brewer" width="900" height="896" class="brews-image" id="brewImage">
+                </div>
+            </div>
+        </section>
+
+        <!-- Divider: small coffee bean, mug and cup icons -->
+        <div class="divider-band band-on-black">
+            <img src="./images/divider-coffee-gold.svg" alt="" width="1600" height="40">
+        </div>
+
+        <!-- ===== S3: ON THE BAR (beans from the chalkboard) ===== -->
+        <section id="beans" class="section band-dark">
+            <div class="container two-col">
+                <img src="./images/photo-shelf.jpg" alt="Brewing gear, Kappu coffee bags and the bean chalkboard on a shelf" width="765" height="956" class="bar-photo">
+                <div>
+                    <h2>ON THE BAR</h2>
+                    <p>A few of the beans from our chalkboard. The line-up rotates, so ask the barista what's pouring today.</p>
+                    <ul class="bean-list">
+                        <li>Rum Barrel</li>
+                        <li>Libérica</li>
+                        <li>Kappu Floral</li>
+                        <li>Koraput Naturals</li>
+                        <li>Melkodige Anoxic Yeast Naturals</li>
+                    </ul>
+                    <div class="button-row">
+                        <a href="./menu.html" class="btn btn-gold">EXPLORE THE MENU</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== S4: COLD BREW CAROUSEL ===== -->
+        <section id="cold-brews" class="cold band-dark">
+            <div class="container center">
+                <h2>FIVE WAYS<br>TO GO COLD</h2>
+                <p>Slow-steeped for hours, served cold. Pick your twist.</p>
+                <div class="cold-track" id="coldTrack">
+                    <a href="./order.html" class="cold-card">
+                        <p class="cold-num">₹220</p>
+                        <h3>CLASSIC COLD BREW</h3>
+                    </a>
+                    <a href="./order.html" class="cold-card">
+                        <p class="cold-num">₹300</p>
+                        <h3>BARREL-AGED COLD BREW</h3>
+                    </a>
+                    <a href="./order.html" class="cold-card">
+                        <p class="cold-num">₹250</p>
+                        <h3>ORANGE COLD BREW</h3>
+                    </a>
+                    <a href="./order.html" class="cold-card">
+                        <p class="cold-num">₹250</p>
+                        <h3>CRANBERRY COLD BREW</h3>
+                    </a>
+                    <a href="./order.html" class="cold-card">
+                        <p class="cold-num">₹250</p>
+                        <h3>COCONUT COLD BREW</h3>
+                    </a>
+                </div>
+                <button type="button" class="carousel-toggle btn btn-outline" id="carouselToggle">PAUSE</button>
+            </div>
+        </section>
+
+        <!-- Divider: small coffee bean, mug and cup icons -->
+        <div class="divider-band band-on-cream">
+            <img src="./images/divider-coffee-brown.svg" alt="" width="1600" height="40">
+        </div>
+
+        <!-- ===== S5: CTA PANEL ===== -->
+        <section id="cta" class="cta">
+            <div class="cta-panel center">
+                <img src="./images/cta-bg-mark.webp" alt="" width="1200" height="800" class="cta-bg-mark">
+                <div class="cta-content">
+                    <h2>START YOUR DAY<br>THE KAPPU WAY</h2>
+                    <a class="btn btn-stamp" href="https://www.zomato.com/bangalore/kappu-hsr-bangalore">ORDER ON ZOMATO</a>
+                    <p class="cta-line">BLACK. BOLD.<br>BREWED BY HAND.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== S6: FAQ ===== -->
+        <section id="faq" class="faq section band-dark">
+            <div class="container">
+                <h2>FREQUENTLY ASKED<br>QUESTIONS</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>01. WHAT BREWING METHODS DO YOU OFFER?</span>
+                            <span class="faq-arrow">↓</span>
+                        </button>
+                        <p class="faq-answer is-hidden">We brew by hand with Pour Over, AeroPress, Chemex and French Press, alongside espresso drinks and our cold brews.</p>
+                    </div>
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>02. DO YOU ONLY SERVE BLACK COFFEE?</span>
+                            <span class="faq-arrow">↓</span>
+                        </button>
+                        <p class="faq-answer is-hidden">Black coffee is our heart, but the menu also has espresso classics, signature drinks, coolers, tea, matcha and chocolate.</p>
+                    </div>
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>03. WHICH BEANS ARE ON THE BAR?</span>
+                            <span class="faq-arrow">↓</span>
+                        </button>
+                        <p class="faq-answer is-hidden">Our manual brews feature different microlots and bean options depending on availability. Ask the barista what's on today.</p>
+                    </div>
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>04. DO YOU HAVE OUTDOOR SEATING?</span>
+                            <span class="faq-arrow">↓</span>
+                        </button>
+                        <p class="faq-answer is-hidden">Yes, we have both indoor and outdoor seating.</p>
+                    </div>
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>05. CAN I ORDER ONLINE?</span>
+                            <span class="faq-arrow">↓</span>
+                        </button>
+                        <p class="faq-answer is-hidden">Yes. You can order on <a href="https://www.zomato.com/bangalore/kappu-hsr-bangalore">Zomato</a>, and you can also order right here on this site from our <a href="./order.html">Order page</a>.</p>
+                    </div>
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>06. WHERE ARE YOU AND WHEN ARE YOU OPEN?</span>
+                            <span class="faq-arrow">↓</span>
+                        </button>
+                        <p class="faq-answer is-hidden">552, 15th Cross, Agaram, 16th Main Road, HSR Layout, Bengaluru. Open [HOURS: CONFIRM].</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== S7: FINAL CTA ===== -->
+        <section id="final-cta" class="final-cta band-dark">
+            <div class="container">
+                <h2 class="final-box">COME FOR ONE CUP.</h2>
+                <p class="final-line">STAY FOR THE SECOND.</p>
+                <div class="button-row">
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Kappu+HSR+Layout+Bengaluru" class="btn btn-gold">GET DIRECTIONS</a>
+                    <a href="tel:+919663726634" class="btn btn-outline">CALL US</a>
+                </div>
+                <div class="final-photo-wrap">
+                    <img src="./images/photo-latte.jpg" alt="A latte with heart latte art in a black Kappu cup" width="378" height="473" class="final-photo">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER (same on all pages) ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <a href="./index.html" class="logo">
+                    <img src="./images/logo-mark.webp" alt="Kappu logo: the Kannada letter ka shaped like a coffee siphon" width="32" height="32">
+                    <span class="logo-text">KAPPU</span>
+                </a>
+                <p class="footer-tagline">CELEBRATING BLACK COFFEE SINCE 14 JUNE 2025</p>
+            </div>
+            <div class="footer-grid">
+                <div class="footer-contact">
+                    <h2 class="footer-title">VISIT</h2>
+                    <p>552, 15th Cross, Agaram,<br>16th Main Road, HSR Layout,<br>Bengaluru</p>
+                    <p><a href="tel:+919663726634">+91 96637 26634</a></p>
+                    <p><a href="mailto:okappuhsr@gmail.com">okappuhsr@gmail.com</a></p>
+                </div>
+                <div>
+                    <h2 class="footer-title">EXPLORE</h2>
+                    <ul class="footer-links">
+                        <li><a href="./index.html">HOME</a></li>
+                        <li><a href="./menu.html">MENU</a></li>
+                        <li><a href="./about.html">ABOUT</a></li>
+                        <li><a href="./visit.html">VISIT</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="footer-title">FOLLOW</h2>
+                    <ul class="footer-links">
+                        <li><a href="https://www.instagram.com/kappubybrewlore/">INSTAGRAM</a></li>
+                        <li><a href="https://www.zomato.com/bangalore/kappu-hsr-bangalore">ZOMATO</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <p class="copyright">© 2026 KAPPU BY BREW LORE. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <!-- ===== MOBILE BOTTOM BAR (same on all pages) ===== -->
+    <div class="mobile-cta-bar">
+        <a href="tel:+919663726634">CALL US</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Kappu+HSR+Layout+Bengaluru">DIRECTIONS</a>
+        <a href="https://www.zomato.com/bangalore/kappu-hsr-bangalore">ORDER</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

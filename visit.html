@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visit Kappu | HSR Layout, Bengaluru</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== HEADER (same on all pages) ===== -->
+    <header class="site-header">
+        <a href="./index.html" class="logo">
+            <img src="./images/logo-mark.webp" alt="Kappu logo: the Kannada letter ka shaped like a coffee siphon" width="32" height="32">
+            <span class="logo-text">KAPPU</span>
+        </a>
+        <nav class="site-nav">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./menu.html">Menu</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./visit.html" class="nav-current">Visit</a></li>
+                <li><a href="./order.html">Order</a></li>
+            </ul>
+        </nav>
+        <a class="btn btn-cream header-cta" href="https://www.zomato.com/bangalore/kappu-hsr-bangalore">ORDER ON ZOMATO</a>
+        <button type="button" class="menu-toggle">Menu</button>
+    </header>
+
+    <main>
+        <!-- ===== FIND US ===== -->
+        <section class="page-hero band-dark">
+            <div class="container">
+                <h1>VISIT KAPPU</h1>
+                <div class="two-col">
+                    <div>
+                        <h2>FIND US</h2>
+                        <p>552, 15th Cross, Agaram,<br>16th Main Road, HSR Layout,<br>Bengaluru, Karnataka, India</p>
+                        <ul class="contact-list">
+                            <li>Phone: <a href="tel:+919663726634">+91 96637 26634</a></li>
+                            <li>Email: <a href="mailto:okappuhsr@gmail.com">okappuhsr@gmail.com</a></li>
+                            <li>Instagram: <a href="https://www.instagram.com/kappubybrewlore/">@kappubybrewlore</a></li>
+                            <li>Zomato: <a href="https://www.zomato.com/bangalore/kappu-hsr-bangalore">Kappu on Zomato</a></li>
+                        </ul>
+                        <h3>OPENING HOURS</h3>
+                        <table class="hours-table">
+                            <thead>
+                                <tr>
+                                    <th>Day</th>
+                                    <th>Hours</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Monday to Sunday</td>
+                                    <td>[HOURS - confirm with owner]</td>
+                                </tr>
+                            </tbody>
+                            <tfoot>
+                                <tr>
+                                    <td colspan="2">Hours may differ by day [CONFIRM]</td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query=Kappu+HSR+Layout+Bengaluru" class="btn btn-gold">GET DIRECTIONS</a>
+                    </div>
+                    <div>
+                        <img src="./images/photo-shelf.jpg" alt="Brewing gear, Kappu coffee bags and the bean chalkboard on a shelf" width="765" height="956" class="visit-photo">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== BREW LIST FORM ===== -->
+        <section id="brew-list" class="brew-list section band-light">
+            <div class="container">
+                <h2>JOIN THE BREW LIST</h2>
+                <p>Hear first when new microlots and cold brews land on the bar.</p>
+                <form action="thank-you.html" class="brew-form" id="brewForm">
+                    <label for="fullName" class="field-label">Your name</label>
+                    <input type="text" id="fullName" name="fullName" class="field" required minlength="2" maxlength="40">
+
+                    <label for="email" class="field-label">Email</label>
+                    <input type="email" id="email" name="email" class="field" required>
+
+                    <p class="form-question">How do you like your coffee?</p>
+                    <div class="choice-row">
+                        <input type="radio" id="styleHot" name="coffeeStyle" value="hot" required>
+                        <label for="styleHot">Hot</label>
+                    </div>
+                    <div class="choice-row">
+                        <input type="radio" id="styleIced" name="coffeeStyle" value="iced">
+                        <label for="styleIced">Iced</label>
+                    </div>
+                    <div class="choice-row">
+                        <input type="radio" id="styleCold" name="coffeeStyle" value="cold-brew">
+                        <label for="styleCold">Cold brew</label>
+                    </div>
+                    <div class="choice-row">
+                        <input type="radio" id="styleManual" name="coffeeStyle" value="manual-brew">
+                        <label for="styleManual">Manual brew</label>
+                    </div>
+
+                    <div class="choice-row consent-row">
+                        <input type="checkbox" id="consent" name="consent" value="yes" required>
+                        <label for="consent">I'm happy for Kappu to email me</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-gold">JOIN THE BREW LIST</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER (same on all pages) ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <a href="./index.html" class="logo">
+                    <img src="./images/logo-mark.webp" alt="Kappu logo: the Kannada letter ka shaped like a coffee siphon" width="32" height="32">
+                    <span class="logo-text">KAPPU</span>
+                </a>
+                <p class="footer-tagline">CELEBRATING BLACK COFFEE SINCE 14 JUNE 2025</p>
+            </div>
+            <div class="footer-grid">
+                <div class="footer-contact">
+                    <h2 class="footer-title">VISIT</h2>
+                    <p>552, 15th Cross, Agaram,<br>16th Main Road, HSR Layout,<br>Bengaluru</p>
+                    <p><a href="tel:+919663726634">+91 96637 26634</a></p>
+                    <p><a href="mailto:okappuhsr@gmail.com">okappuhsr@gmail.com</a></p>
+                </div>
+                <div>
+                    <h2 class="footer-title">EXPLORE</h2>
+                    <ul class="footer-links">
+                        <li><a href="./index.html">HOME</a></li>
+                        <li><a href="./menu.html">MENU</a></li>
+                        <li><a href="./about.html">ABOUT</a></li>
+                        <li><a href="./visit.html">VISIT</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="footer-title">FOLLOW</h2>
+                    <ul class="footer-links">
+                        <li><a href="https://www.instagram.com/kappubybrewlore/">INSTAGRAM</a></li>
+                        <li><a href="https://www.zomato.com/bangalore/kappu-hsr-bangalore">ZOMATO</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <p class="copyright">© 2026 KAPPU BY BREW LORE. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <!-- ===== MOBILE BOTTOM BAR (same on all pages) ===== -->
+    <div class="mobile-cta-bar">
+        <a href="tel:+919663726634">CALL US</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Kappu+HSR+Layout+Bengaluru">DIRECTIONS</a>
+        <a href="https://www.zomato.com/bangalore/kappu-hsr-bangalore">ORDER</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

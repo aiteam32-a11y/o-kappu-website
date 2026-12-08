@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Online | Kappu by Brew Lore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== HEADER (same on all pages) ===== -->
+    <header class="site-header">
+        <a href="./index.html" class="logo">
+            <img src="./images/logo-mark.webp" alt="Kappu logo: the Kannada letter ka shaped like a coffee siphon" width="32" height="32">
+            <span class="logo-text">KAPPU</span>
+        </a>
+        <nav class="site-nav">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./menu.html">Menu</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./visit.html">Visit</a></li>
+                <li><a href="./order.html" class="nav-current">Order</a></li>
+            </ul>
+        </nav>
+        <a class="btn btn-cream header-cta" href="https://www.zomato.com/bangalore/kappu-hsr-bangalore">ORDER ON ZOMATO</a>
+        <button type="button" class="menu-toggle">Menu</button>
+    </header>
+
+    <main>
+        <!-- ===== PAGE HERO ===== -->
+        <section class="page-hero band-dark">
+            <div class="container">
+                <h1>ORDER ONLINE</h1>
+                <p>Build your order, add your details and choose UPI or cash. Your order is sent to Kappu by email. Nothing is charged on this website.</p>
+                <p class="step-label" id="stepLabel">Step 1 of 4: Choose your drinks</p>
+            </div>
+        </section>
+
+        <!-- ===== STEP 1: CART ===== -->
+        <section id="stepCart" class="step section band-light">
+            <div class="container order-layout">
+                <div class="order-menu" id="orderMenu">
+                    <h2>CHOOSE YOUR DRINKS</h2>
+                    <a href="#cartPanel" class="cart-jump" id="cartJump">View cart (0 items)</a>
+                    <h3>ESPRESSO</h3>
+                    <div class="order-item">
+                        <span class="order-name">Espresso</span>
+                        <span class="order-price">₹120</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Americano (Hot)</span>
+                        <span class="order-price">₹140</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Americano (Iced)</span>
+                        <span class="order-price">₹150</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Cortado (Hot)</span>
+                        <span class="order-price">₹140</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Cortado (Iced)</span>
+                        <span class="order-price">₹160</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Macchiato</span>
+                        <span class="order-price">₹140</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Cappuccino</span>
+                        <span class="order-price">₹160</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Latte (Hot)</span>
+                        <span class="order-price">₹160</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Latte (Iced)</span>
+                        <span class="order-price">₹180</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Flat White</span>
+                        <span class="order-price">₹170</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Spanish Latte (Hot)</span>
+                        <span class="order-price">₹190</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Spanish Latte (Iced)</span>
+                        <span class="order-price">₹210</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Mocha (Hot)</span>
+                        <span class="order-price">₹210</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">Add-on: 99% dark chocolate</span>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Mocha (Iced)</span>
+                        <span class="order-price">₹230</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">Add-on: 99% dark chocolate</span>
+                    </div>
+                    <h3>SIGNATURES</h3>
+                    <div class="order-item">
+                        <span class="order-name">Drunken Latte (Hot)</span>
+                        <span class="order-price">₹240</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">Barrel-aged espresso, condensed milk, milk of choice</span>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Drunken Latte (Iced)</span>
+                        <span class="order-price">₹260</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">Barrel-aged espresso, condensed milk, milk of choice</span>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Vietnamese Iced Coffee</span>
+                        <span class="order-price">₹190</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">Brewed coffee, condensed milk, cinnamon, shaken with ice</span>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Orange Zest Mocha (Hot)</span>
+                        <span class="order-price">₹280</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">99% cacao, in-house orange puree, espresso, milk of choice</span>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Orange Zest Mocha (Iced)</span>
+                        <span class="order-price">₹300</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">99% cacao, in-house orange puree, espresso, milk of choice</span>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">House Filter Coffee</span>
+                        <span class="order-price">₹150</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">South Indian style, espresso base</span>
+                    </div>
+                    <h3>MANUAL BREW</h3>
+                    <div class="order-item">
+                        <span class="order-name">Pour Over (Hot)</span>
+                        <span class="order-price">₹180</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Pour Over (Iced)</span>
+                        <span class="order-price">₹200</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">AeroPress (Hot)</span>
+                        <span class="order-price">₹180</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">AeroPress (Iced)</span>
+                        <span class="order-price">₹200</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Chemex (Hot)</span>
+                        <span class="order-price">₹180</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Chemex (Iced)</span>
+                        <span class="order-price">₹200</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">French Press (Hot)</span>
+                        <span class="order-price">₹180</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">French Press (Iced)</span>
+                        <span class="order-price">₹200</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <h3>COLD BREW</h3>
+                    <div class="order-item">
+                        <span class="order-name">Classic Cold Brew</span>
+                        <span class="order-price">₹220</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">House brew, 24-hour steep</span>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Barrel-Aged Cold Brew</span>
+                        <span class="order-price">₹300</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">Barrel-aged beans, 28-hour steep</span>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Orange Cold Brew</span>
+                        <span class="order-price">₹250</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">Classic cold brew, in-house orange puree</span>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Cranberry Cold Brew</span>
+                        <span class="order-price">₹250</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">Classic cold brew, cranberry juice</span>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Coconut Cold Brew</span>
+                        <span class="order-price">₹250</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">Classic cold brew, coconut water</span>
+                    </div>
+                    <h3>COOLERS</h3>
+                    <div class="order-item">
+                        <span class="order-name">Espresso Tonic</span>
+                        <span class="order-price">₹180</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Espresso Ginger-Ale</span>
+                        <span class="order-price">₹180</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Cascara Spritzer</span>
+                        <span class="order-price">₹220</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <h3>NON COFFEE</h3>
+                    <div class="order-item">
+                        <span class="order-name">Hot Chocolate</span>
+                        <span class="order-price">₹230</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">Add-on: 99% dark chocolate</span>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Cold Chocolate</span>
+                        <span class="order-price">₹250</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">Add-on: 99% dark chocolate</span>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Matcha Latte (Hot)</span>
+                        <span class="order-price">₹210</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Matcha Latte (Iced)</span>
+                        <span class="order-price">₹230</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <h3>TEA</h3>
+                    <div class="order-item">
+                        <span class="order-name">Cascara Tea</span>
+                        <span class="order-price">₹180</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Green Tea</span>
+                        <span class="order-price">₹150</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Peppermint Tea</span>
+                        <span class="order-price">₹150</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Chamomile Tea</span>
+                        <span class="order-price">₹150</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <h3>SUMMER SPECIALS</h3>
+                    <div class="order-item">
+                        <span class="order-name">The Toasted One</span>
+                        <span class="order-price">₹260</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">In-house toasted coconut syrup, espresso over coconut milk and ice</span>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Blueberry Noir</span>
+                        <span class="order-price">₹250</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">Blueberry compote, tonic water and espresso over ice</span>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Island Black</span>
+                        <span class="order-price">₹260</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">Espresso and coconut cream, layered over coconut water and ice</span>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">The Kappu Mazagran</span>
+                        <span class="order-price">₹260</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">Espresso shaken with lemon and mint, served over ice</span>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Cold Fashioned</span>
+                        <span class="order-price">₹320</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">Whiskey barrel cold brew and bitters over ice, garnished with orange peel</span>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">The Green Cloud</span>
+                        <span class="order-price">₹300</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                        <span class="item-note">Matcha whipped with coconut cream, layered over coconut water and ice</span>
+                    </div>
+                    <h3>ADD-ONS</h3>
+                    <div class="order-item">
+                        <span class="order-name">Extra Espresso Shot</span>
+                        <span class="order-price">₹60</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Almond, Oat or Soy Milk</span>
+                        <span class="order-price">₹30</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Honey</span>
+                        <span class="order-price">₹20</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Tonic Water</span>
+                        <span class="order-price">₹50</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Ginger Ale</span>
+                        <span class="order-price">₹50</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">Coconut Water</span>
+                        <span class="order-price">₹60</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                    <div class="order-item">
+                        <span class="order-name">99% Dark Chocolate</span>
+                        <span class="order-price">₹50</span>
+                        <button type="button" class="btn btn-gold add-btn">ADD</button>
+                    </div>
+                </div>
+                <div class="cart-panel" id="cartPanel">
+                    <h2>YOUR CART</h2>
+                    <p id="cartEmpty">Your cart is empty. Add a drink to start.</p>
+                    <ul class="cart-list" id="cartList"></ul>
+                    <p class="cart-total">Total: <span id="cartTotal">₹0</span></p>
+                    <p class="form-error" id="cartMessage"></p>
+                    <button type="button" class="btn btn-gold" id="toCheckout">CONTINUE TO CHECKOUT</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== STEP 2: CHECKOUT (customer details) ===== -->
+        <section id="stepCheckout" class="step section band-dark is-hidden">
+            <div class="container">
+                <h2>YOUR DETAILS</h2>
+                <p>Kappu uses these only to confirm and deliver your order. Delivery area and charges will be confirmed when Kappu contacts you.</p>
+                <form action="order.html" class="order-form" id="checkoutForm">
+                    <label for="custName" class="field-label">Full name</label>
+                    <input type="text" id="custName" name="custName" class="field" minlength="2" maxlength="40">
+
+                    <label for="custEmail" class="field-label">Email</label>
+                    <input type="email" id="custEmail" name="custEmail" class="field" maxlength="60">
+
+                    <label for="custPhone" class="field-label">Phone number</label>
+                    <input type="text" id="custPhone" name="custPhone" class="field" minlength="10" maxlength="15">
+
+                    <label for="custAddress" class="field-label">Delivery address</label>
+                    <input type="text" id="custAddress" name="custAddress" class="field" minlength="10" maxlength="120">
+
+                    <p class="form-error" id="checkoutError"></p>
+                    <div class="button-row">
+                        <button type="button" class="btn btn-outline" id="backToCart">BACK TO CART</button>
+                        <button type="button" class="btn btn-gold" id="toPayment">CONTINUE TO PAYMENT</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- ===== STEP 3: PAYMENT (UPI or cash) ===== -->
+        <section id="stepPayment" class="step section band-dark is-hidden">
+            <div class="container">
+                <h2>PAYMENT</h2>
+                <p>Choose how you would like to pay. Nothing is charged on this website.</p>
+                <div class="pay-options">
+                    <div class="choice-row">
+                        <input type="radio" id="payUpi" name="payMethod" value="upi">
+                        <label for="payUpi">Pay with UPI</label>
+                    </div>
+                    <div class="choice-row">
+                        <input type="radio" id="payCash" name="payMethod" value="cash">
+                        <label for="payCash">Pay with cash</label>
+                    </div>
+                </div>
+                <div class="pay-box is-hidden" id="upiBox">
+                    <p>Kappu will confirm your order and send you a UPI payment request. Never share your UPI PIN with anyone.</p>
+                    <label for="upiId" class="field-label">Your UPI ID (for example name@bank)</label>
+                    <input type="text" id="upiId" name="upiId" class="field" maxlength="50">
+                </div>
+                <div class="pay-box is-hidden" id="cashBox">
+                    <p>Pay in cash when you collect or receive your order. Please keep the exact change ready if you can.</p>
+                </div>
+                <p class="form-error" id="paymentError"></p>
+                <div class="button-row">
+                    <button type="button" class="btn btn-outline" id="backToCheckout">BACK TO DETAILS</button>
+                    <button type="button" class="btn btn-gold" id="toReview">REVIEW ORDER</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== STEP 4: REVIEW AND SEND ===== -->
+        <section id="stepReview" class="step section band-dark is-hidden">
+            <div class="container">
+                <h2>REVIEW YOUR ORDER</h2>
+                <ul class="review-list" id="reviewList"></ul>
+                <p class="cart-total">Total: <span id="reviewTotal">₹0</span></p>
+                <p id="reviewName"></p>
+                <p id="reviewContact"></p>
+                <p id="reviewAddress"></p>
+                <p id="reviewPay"></p>
+                <p>Press the button below and your email app opens with the order ready to send to Kappu. Your order is only placed once Kappu receives it and confirms it with you.</p>
+                <div class="button-row">
+                    <button type="button" class="btn btn-outline" id="backToPayment">BACK TO PAYMENT</button>
+                    <a href="mailto:okappuhsr@gmail.com" class="btn btn-gold" id="mailLink">EMAIL ORDER TO KAPPU</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER (same on all pages) ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <a href="./index.html" class="logo">
+                    <img src="./images/logo-mark.webp" alt="Kappu logo: the Kannada letter ka shaped like a coffee siphon" width="32" height="32">
+                    <span class="logo-text">KAPPU</span>
+                </a>
+                <p class="footer-tagline">CELEBRATING BLACK COFFEE SINCE 14 JUNE 2025</p>
+            </div>
+            <div class="footer-grid">
+                <div class="footer-contact">
+                    <h2 class="footer-title">VISIT</h2>
+                    <p>552, 15th Cross, Agaram,<br>16th Main Road, HSR Layout,<br>Bengaluru</p>
+                    <p><a href="tel:+919663726634">+91 96637 26634</a></p>
+                    <p><a href="mailto:okappuhsr@gmail.com">okappuhsr@gmail.com</a></p>
+                </div>
+                <div>
+                    <h2 class="footer-title">EXPLORE</h2>
+                    <ul class="footer-links">
+                        <li><a href="./index.html">HOME</a></li>
+                        <li><a href="./menu.html">MENU</a></li>
+                        <li><a href="./about.html">ABOUT</a></li>
+                        <li><a href="./visit.html">VISIT</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="footer-title">FOLLOW</h2>
+                    <ul class="footer-links">
+                        <li><a href="https://www.instagram.com/kappubybrewlore/">INSTAGRAM</a></li>
+                        <li><a href="https://www.zomato.com/bangalore/kappu-hsr-bangalore">ZOMATO</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <p class="copyright">© 2026 KAPPU BY BREW LORE. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <!-- ===== MOBILE BOTTOM BAR (same on all pages) ===== -->
+    <div class="mobile-cta-bar">
+        <a href="tel:+919663726634">CALL US</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Kappu+HSR+Layout+Bengaluru">DIRECTIONS</a>
+        <a href="https://www.zomato.com/bangalore/kappu-hsr-bangalore">ORDER</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
